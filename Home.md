@@ -1,92 +1,66 @@
-# v1.11.0 — Email Campaign Fixes, Dashboard TypeError Fix, Resend Integration
+# NationForge Community – Wiki
 
-**Kiadás dátuma:** 2026-05-08
-**Tag:** `v1.11.0`
-**Commit:** `36faaba`
+Welcome to the NationForge Community Edition wiki. Here you'll find release notes, feature documentation and technical references.
 
----
+## Release Notes
 
-## Összefoglalás
+| Version | Date | Highlights |
+|---|---|---|
+| [v1.22.0](v1.22.0-Release-Notes) | May 16, 2026 | Email open & click tracking |
+| [v1.21.0](v1.21.0-Release-Notes) | May 16, 2026 | One-click unsubscribe landing page |
+| [v1.20.0](v1.20.0-Release-Notes) | May 16, 2026 | Automated drip / sequence campaigns |
+| [v1.19.0](v1.19.0-Release-Notes) | May 16, 2026 | Campaign audience segmentation |
+| [v1.18.0](v1.18.0-Release-Notes) | May 16, 2026 | Email template library |
+| [v1.17.0](v1.17.0-Release-Notes) | May 16, 2026 | Donation export (CSV, XLSX, PDF) |
+| [v1.16.0](v1.16.0-Release-Notes) | May 16, 2026 | Public online donation form & Stripe/Barion |
+| [v1.15.0](v1.15.0-Release-Notes) | May 16, 2026 | Task comments, file attachments & Gantt view |
+| [v1.14.0](v1.14.0-Release-Notes) | May 16, 2026 | German, Romanian & Slovak language packs |
+| [v1.13.0](v1.13.0-Release-Notes) | May 12, 2026 | Event QR check-in & waitlist management |
+| [v1.12.0](v1.12.0-Release-Notes) | May 10, 2026 | Flag icons, advanced filters, duplicate detection, lead scoring |
+| [v1.11.0](v1.11.0-Release-Notes) | May 8, 2026 | Email campaign fixes, Dashboard TypeError, Resend integration |
 
-Ez a kiadás egy email kampány modul hibajavítás csomagot, egy Windows-specifikus Dashboard TypeError javítást és a Resend email integráció beállítását tartalmazza.
+## Feature Documentation
 
----
-
-## Változások
-
-### Email kampány modul — hibajavítás csomag (Pro)
-
-**Érintett fájl:** `app/Http/Controllers/Admin/CampaignController.php`
-
-| Hiba | Javítás |
+| Page | Description |
 |---|---|
-| `where('newsletter', true)` — nem létező oszlop | `where('is_subscribed', true)` |
-| `pluck('email', 'name')` — nem létező `name` oszlop | `get()->pluck('email', 'full_name')` |
-| `catch (\Exception $e)` — unused változó | `catch (\Exception)` |
-| Utolsó `update()` hívás védtelen | `try/catch` fallback `['status' => 'sent']` |
+| [Dashboard](Dashboard) | Dashboard overview, stat cards and Chart.js charts |
+| [Contacts](Contacts) | CRM — contacts database, statuses, filters, import/export |
+| [Events](Events) | Events management, registration, QR check-in, waitlist |
+| [Groups](Groups) | Groups, chat, file sharing, group calendar |
+| [Donations](Donations) | Donation records, public form, export, Stripe/Barion |
+| [Projects](Projects) | Project & task management, comments, Gantt view |
+| [Users](Users) | User management, roles, invitations, audit log |
+| [Settings](Settings) | App configuration, branding, mail, payment |
+| [Manage Help](Manage-Help) | Help article editor |
+| [Changelog Page](Changelog-Page) | In-app changelog feature |
 
-**Érintett fájl:** `resources/views/admin/campaigns/index.blade.php`
+## Quick Start
 
-- Modal CSS osztály javítás: `nf-modal-backdrop` → `nf-overlay`
-- Piszkozat kampányoknál a fogadók száma megjelenik (`$subscriberCount`)
+```bash
+# Clone and install
+git clone https://github.com/programozas-kft/nationforge-community.git
+cd nationforge-community
+composer install && npm install
 
-**Érintett fájl:** `app/Mail/CampaignMail.php`
+# Configure
+cp .env.example .env
+php artisan key:generate
+# Edit .env: DB_DATABASE, DB_USERNAME, DB_PASSWORD
 
-- `envelope()`: explicit `from: new Address($fromEmail, $fromName)` — csonkított feladó cím javítva
+# Run
+php artisan migrate --seed
+php artisan storage:link
+npm run build
 
----
-
-### Migrációk
-
-| Fájl | Leírás |
-|---|---|
-| `2026_05_08_193736_add_failed_count_to_email_campaigns_table.php` | `failed_count` oszlop hozzáadása |
-| `2026_05_08_202935_add_failed_status_to_email_campaigns_table.php` | `failed` ENUM érték hozzáadása |
-| `2026_05_08_190846_create_email_campaigns_table.php` | **Törölve** — duplikált migráció (Forge deployment fix) |
-
----
-
-### Dashboard TypeError javítás
-
-**Érintett fájlok:** `resources/views/dashboard.blade.php`, `resources/views/livewire/layout/navigation.blade.php`
-
-**Gyökérok:** Windows fájlrendszer case-insensitive → `__("Dashboard")` → `lang/hu/dashboard.php` teljes PHP tömb → `htmlspecialchars(): array given` TypeError
-
-**Javítás:** `__("Dashboard")` → `__("nav.dashboard")` mindkét fájlban
-
----
-
-### Resend email integráció
-
-**Érintett fájl:** `config/services.php`
-
-```php
-// Előtte
-'resend' => ['key' => env('RESEND_API_KEY')],
-
-// Utána
-'resend' => ['key' => env('RESEND_KEY')],
+# Create first admin user
+php artisan tinker
+# >>> $u = User::create(['name'=>'Admin','email'=>'admin@example.com','password'=>bcrypt('password')]);
+# >>> $u->assignRole('super-admin');
 ```
 
-**.env beállítások:**
-```
-MAIL_MAILER=resend
-RESEND_KEY=re_xxxxxxxxxx
-MAIL_FROM_ADDRESS=noreply@sajatdomain.hu
-MAIL_FROM_NAME="NationForge"
-```
+## Links
 
----
-
-### Dokumentáció
-
-- `changelog.blade.php`: v1.11.0 bejegyzés (7 elem, kétnyelvű HU/EN)
-- `README.md`: Email Campaigns (Pro) feature szekció; roadmap item kipipálva
-- `database/seeders/HelpArticleEmailCampaignSeeder.php`: kétnyelvű súgó cikk
-
----
-
-## Kapcsolódó
-
-- Issue: [#14](https://github.com/programozas-kft/nationforge-community/issues/14)
-- Tag: [v1.11.0](https://github.com/programozas-kft/nationforge-community/releases/tag/v1.11.0)
+- [GitHub Repository](https://github.com/programozas-kft/nationforge-community)
+- [Report a Bug](https://github.com/programozas-kft/nationforge-community/issues)
+- [NationForge Pro](https://github.com/programozas-kft/nationforge-pro)
+- Contact: [programozas.kft@gmail.com](mailto:programozas.kft@gmail.com)
