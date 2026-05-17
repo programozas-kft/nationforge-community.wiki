@@ -1,4 +1,4 @@
-# Language Switcher
+﻿# Language Switcher
 
 NationForge supports **five UI languages**. The language switcher lets every user instantly change the interface language.
 
@@ -6,18 +6,18 @@ NationForge supports **five UI languages**. The language switcher lets every use
 
 | Code | Language | Flag |
 |------|----------|------|
-| `hu` | Hungarian | 🇭🇺 (default) |
-| `en` | English | 🇬🇧 |
-| `de` | German | 🇩🇪 |
-| `ro` | Romanian | 🇷🇴 |
-| `sk` | Slovak | 🇸🇰 |
+| `hu` | Hungarian | đź‡­đź‡ş (default) |
+| `en` | English | đź‡¬đź‡§ |
+| `de` | German | đź‡©đź‡Ş |
+| `ro` | Romanian | đź‡·đź‡´ |
+| `sk` | Slovak | đź‡¸đź‡° |
 
 ## Where to Switch
 
-- **Admin sidebar** — flag icons at the bottom of the navigation
-- **Help guide sidebar** — flag row at the bottom of the help panel
+- **Admin sidebar** â€” flag icons at the bottom of the navigation
+- **Help guide sidebar** â€” flag row at the bottom of the help panel
 
-Clicking a flag calls `GET /locale/{locale}`, which stores the chosen locale in the session and redirects back. The change takes effect immediately — no page reload required beyond the redirect.
+Clicking a flag calls `GET /locale/{locale}`, which stores the chosen locale in the session and redirects back. The change takes effect immediately â€” no page reload required beyond the redirect.
 
 ## Help Documentation Languages
 
@@ -37,5 +37,5 @@ Language switcher is available in the admin sidebar (bottom) and in the help gui
 
 ## Related
 
-- [Manage Help](Manage-Help) — editing help article translations
-- [Settings](Settings) — default language configuration
+- [Manage Help](15-Manage-Help) â€” editing help article translations
+- [Settings](13-Settings) â€” default language configuration

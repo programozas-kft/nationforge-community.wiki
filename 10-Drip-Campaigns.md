@@ -1,6 +1,6 @@
-# Drip Campaigns
+﻿# Drip Campaigns
 
-**Drip campaigns** (automated email sequences) send a pre-defined series of emails to enrolled contacts at set intervals — without any manual intervention after setup.
+**Drip campaigns** (automated email sequences) send a pre-defined series of emails to enrolled contacts at set intervals â€” without any manual intervention after setup.
 
 ## How It Works
 
@@ -21,7 +21,7 @@
 
 | Field | Notes |
 |-------|-------|
-| Position | Step order (1, 2, 3 …) |
+| Position | Step order (1, 2, 3 â€¦) |
 | Delay (days) | Days after the previous step (Step 1: days after enrolment) |
 | Subject | Email subject |
 | Sender name | Displayed "From" name |
@@ -54,10 +54,10 @@ Individual send records include `opened_at` and `clicked_at` tracking (since v1.
 
 ## Navigation
 
-`Admin → Drip Campaigns`
+`Admin â†’ Drip Campaigns`
 
 ## Related
 
-- [Email Campaigns](Email-Campaigns) — one-off bulk emails
-- [Contacts](Contacts) — recipient management
-- [Audit Log](Audit-Log) — enrolment events are logged
+- [Email Campaigns](09-Email-Campaigns) â€” one-off bulk emails
+- [Contacts](02-Contacts) â€” recipient management
+- [Audit Log](12-Audit-Log) â€” enrolment events are logged

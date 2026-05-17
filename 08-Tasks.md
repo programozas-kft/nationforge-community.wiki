@@ -1,4 +1,4 @@
-# Tasks
+﻿# Tasks
 
 The **Tasks** module provides a lightweight to-do and activity tracker for the admin team. Tasks can be assigned to team members, linked to contacts or projects, and tracked through a status workflow.
 
@@ -17,7 +17,7 @@ The **Tasks** module provides a lightweight to-do and activity tracker for the a
 ## Status Workflow
 
 ```
-Open  →  In Progress  →  Completed
+Open  â†’  In Progress  â†’  Completed
 ```
 
 Status changes are recorded in the activity log with timestamp and user.
@@ -25,7 +25,7 @@ Status changes are recorded in the activity log with timestamp and user.
 ## Task List
 
 - Filter by **status**, **priority**, **assignee** or **due date**
-- **My Tasks** toggle — show only tasks assigned to the current user
+- **My Tasks** toggle â€” show only tasks assigned to the current user
 - Overdue tasks are highlighted
 
 ## Notifications
@@ -34,10 +34,10 @@ Assigned users receive an in-app notification when a task is assigned to them or
 
 ## Navigation
 
-`Admin → Tasks`
+`Admin â†’ Tasks`
 
 ## Related
 
-- [Projects](Projects) — tasks can be linked to a project
-- [Contacts](Contacts) — tasks can be linked to a contact
-- [Audit Log](Audit-Log) — task status changes are logged
+- [Projects](07-Projects) â€” tasks can be linked to a project
+- [Contacts](02-Contacts) â€” tasks can be linked to a contact
+- [Audit Log](12-Audit-Log) â€” task status changes are logged

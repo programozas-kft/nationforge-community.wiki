@@ -26,32 +26,32 @@ Welcome to the NationForge Community Edition wiki. Here you'll find release note
 
 | Page | Description |
 |------|-------------|
-| [Dashboard](Dashboard) | Stat cards, Chart.js charts and activity overview |
-| [Contacts](Contacts) | CRM — contacts database, statuses, filters, import/export, lead scoring |
-| [Groups](Groups) | Groups, member management, chat, file sharing, group calendar |
-| [Files & Calendar](Files-and-Calendar) | Group-level file storage and group calendar |
-| [Events](Events) | Event management, public registration, QR check-in, waitlist |
+| [01 – Dashboard](01-Dashboard) | Stat cards, Chart.js charts and activity overview |
+| [02 – Contacts](02-Contacts) | CRM — contacts database, statuses, filters, import/export, lead scoring |
+| [03 – Groups](03-Groups) | Groups, member management, chat, file sharing, group calendar |
+| [04 – Files & Calendar](04-Files-and-Calendar) | Group-level file storage and group calendar |
+| [05 – Events](05-Events) | Event management, public registration, QR check-in, waitlist |
 
 ### Organizer
 
 | Page | Description |
 |------|-------------|
-| [Donations](Donations) | Donation records, public donation form, export, Stripe/Barion |
-| [Projects](Projects) | Project & task management, comments, Gantt view |
-| [Tasks](Tasks) | Team to-do list — priorities, assignees, due dates, status workflow |
-| [Email Campaigns](Email-Campaigns) | Bulk email, Markdown editor, open & click tracking, unsubscribe |
-| [Drip Campaigns](Drip-Campaigns) | Automated email sequences, triggers, enrollment management |
+| [06 – Donations](06-Donations) | Donation records, public donation form, export, Stripe/Barion |
+| [07 – Projects](07-Projects) | Project & task management, comments, Gantt view |
+| [08 – Tasks](08-Tasks) | Team to-do list — priorities, assignees, due dates, status workflow |
+| [09 – Email Campaigns](09-Email-Campaigns) | Bulk email, Markdown editor, open & click tracking, unsubscribe |
+| [10 – Drip Campaigns](10-Drip-Campaigns) | Automated email sequences, triggers, enrollment management |
 
 ### Administration
 
 | Page | Description |
 |------|-------------|
-| [Users](Users) | User management, roles, invitations |
-| [Audit Log](Audit-Log) | Full action history — who did what and when |
-| [Settings](Settings) | App configuration, branding, SMTP, payment gateways |
-| [Changelog Page](Changelog-Page) | In-app version history feature |
-| [Manage Help](Manage-Help) | Help article editor — HU / EN / DE / RO / SK |
-| [Language Switcher](Language-Switcher) | UI language selection, locale architecture |
+| [11 – Users](11-Users) | User management, roles, invitations |
+| [12 – Audit Log](12-Audit-Log) | Full action history — who did what and when |
+| [13 – Settings](13-Settings) | App configuration, branding, SMTP, payment gateways |
+| [14 – Changelog Page](14-Changelog-Page) | In-app version history feature |
+| [15 – Manage Help](15-Manage-Help) | Help article editor — HU / EN / DE / RO / SK |
+| [16 – Language Switcher](16-Language-Switcher) | UI language selection, locale architecture |
 
 ## Quick Start
 

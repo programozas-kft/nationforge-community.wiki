@@ -1,4 +1,4 @@
-# Files & Calendar (Group)
+﻿# Files & Calendar (Group)
 
 Each group in NationForge has its own **file storage** and **calendar** accessible from the group detail page.
 
@@ -25,9 +25,9 @@ Group-specific events and appointments can be created in the group calendar. The
 
 ## Navigation
 
-`Admin → Groups → [Group name] → Files / Calendar tab`
+`Admin â†’ Groups â†’ [Group name] â†’ Files / Calendar tab`
 
 ## Related
 
-- [Groups](Groups) — group management overview
-- [Events](Events) — organisation-wide events module
+- [Groups](03-Groups) â€” group management overview
+- [Events](05-Events) â€” organisation-wide events module

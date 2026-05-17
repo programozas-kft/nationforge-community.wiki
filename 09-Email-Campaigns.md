@@ -1,4 +1,4 @@
-# Email Campaigns
+﻿# Email Campaigns
 
 The **Email Campaigns** module lets you compose and send bulk emails (newsletters) to contacts, groups or saved filter segments.
 
@@ -9,7 +9,7 @@ The **Email Campaigns** module lets you compose and send bulk emails (newsletter
 | Subject | Email subject line |
 | Sender name | Displayed "From" name |
 | Recipients | All contacts, one or more groups, or a saved segment |
-| Content | Markdown editor — supports headings, lists, bold, images, links |
+| Content | Markdown editor â€” supports headings, lists, bold, images, links |
 | Schedule | Send immediately or schedule for a future date/time |
 
 ## Personalisation Tokens
@@ -26,7 +26,7 @@ Since **v1.22.0**, every sent email contains an invisible tracking pixel and all
 | Metric | Description |
 |--------|-------------|
 | **Opens** | Number of recipients who opened the email (image loading required) |
-| **Open rate** | Opens ÷ sent × 100 % |
+| **Open rate** | Opens Ă· sent Ă— 100 % |
 | **Clicks** | Number of recipients who clicked at least one link |
 
 Statistics appear in the campaign list in real time.
@@ -46,10 +46,10 @@ Every campaign email includes an **Unsubscribe** link automatically. Contacts wh
 
 ## Navigation
 
-`Admin → Email Campaigns`
+`Admin â†’ Email Campaigns`
 
 ## Related
 
-- [Drip Campaigns](Drip-Campaigns) — automated multi-step email sequences
-- [Contacts](Contacts) — recipient management
-- [Audit Log](Audit-Log) — send events are logged
+- [Drip Campaigns](10-Drip-Campaigns) â€” automated multi-step email sequences
+- [Contacts](02-Contacts) â€” recipient management
+- [Audit Log](12-Audit-Log) â€” send events are logged
