@@ -54,6 +54,7 @@ Welcome to the NationForge Community Edition wiki. Here you'll find release note
 | [14 – Changelog Page](14-Changelog-Page) | In-app version history feature |
 | [15 – Manage Help](15-Manage-Help) | Help article editor — HU / EN / DE / RO / SK |
 | [16 – Language Switcher](16-Language-Switcher) | UI language selection, locale architecture |
+| [17 – Integrations](17-Integrations) | Google Calendar / iCal, Facebook Events, Zapier & Make |
 
 ## Quick Start
 
