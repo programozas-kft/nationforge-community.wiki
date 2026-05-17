@@ -6,6 +6,8 @@ Welcome to the NationForge Community Edition wiki. Here you'll find release note
 
 | Version | Date | Highlights |
 |---------|------|------------|
+| [v1.25.0](v1.25.0-Release-Notes) | May 17, 2026 | Google Calendar, Facebook Events, Zapier/Make integrations |
+| [v1.24.0](v1.24.0-Release-Notes) | May 17, 2026 | Outgoing webhooks (12 event types, HMAC-signed) |
 | [v1.23.0](v1.23.0-Release-Notes) | May 17, 2026 | Multilingual help (DE / RO / SK) |
 | [v1.22.0](v1.22.0-Release-Notes) | May 16, 2026 | Email open & click tracking |
 | [v1.21.0](v1.21.0-Release-Notes) | May 16, 2026 | One-click unsubscribe landing page |
