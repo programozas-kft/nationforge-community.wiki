@@ -5,7 +5,8 @@ Welcome to the NationForge Community Edition wiki. Here you'll find release note
 ## Release Notes
 
 | Version | Date | Highlights |
-|---|---|---|
+|---------|------|------------|
+| [v1.23.0](v1.23.0-Release-Notes) | May 17, 2026 | Multilingual help (DE / RO / SK) |
 | [v1.22.0](v1.22.0-Release-Notes) | May 16, 2026 | Email open & click tracking |
 | [v1.21.0](v1.21.0-Release-Notes) | May 16, 2026 | One-click unsubscribe landing page |
 | [v1.20.0](v1.20.0-Release-Notes) | May 16, 2026 | Automated drip / sequence campaigns |
@@ -21,18 +22,36 @@ Welcome to the NationForge Community Edition wiki. Here you'll find release note
 
 ## Feature Documentation
 
+### Menu
+
 | Page | Description |
-|---|---|
-| [Dashboard](Dashboard) | Dashboard overview, stat cards and Chart.js charts |
-| [Contacts](Contacts) | CRM — contacts database, statuses, filters, import/export |
-| [Events](Events) | Events management, registration, QR check-in, waitlist |
-| [Groups](Groups) | Groups, chat, file sharing, group calendar |
-| [Donations](Donations) | Donation records, public form, export, Stripe/Barion |
+|------|-------------|
+| [Dashboard](Dashboard) | Stat cards, Chart.js charts and activity overview |
+| [Contacts](Contacts) | CRM — contacts database, statuses, filters, import/export, lead scoring |
+| [Groups](Groups) | Groups, member management, chat, file sharing, group calendar |
+| [Files & Calendar](Files-and-Calendar) | Group-level file storage and group calendar |
+| [Events](Events) | Event management, public registration, QR check-in, waitlist |
+
+### Organizer
+
+| Page | Description |
+|------|-------------|
+| [Donations](Donations) | Donation records, public donation form, export, Stripe/Barion |
 | [Projects](Projects) | Project & task management, comments, Gantt view |
-| [Users](Users) | User management, roles, invitations, audit log |
-| [Settings](Settings) | App configuration, branding, mail, payment |
-| [Manage Help](Manage-Help) | Help article editor |
-| [Changelog Page](Changelog-Page) | In-app changelog feature |
+| [Tasks](Tasks) | Team to-do list — priorities, assignees, due dates, status workflow |
+| [Email Campaigns](Email-Campaigns) | Bulk email, Markdown editor, open & click tracking, unsubscribe |
+| [Drip Campaigns](Drip-Campaigns) | Automated email sequences, triggers, enrollment management |
+
+### Administration
+
+| Page | Description |
+|------|-------------|
+| [Users](Users) | User management, roles, invitations |
+| [Audit Log](Audit-Log) | Full action history — who did what and when |
+| [Settings](Settings) | App configuration, branding, SMTP, payment gateways |
+| [Changelog Page](Changelog-Page) | In-app version history feature |
+| [Manage Help](Manage-Help) | Help article editor — HU / EN / DE / RO / SK |
+| [Language Switcher](Language-Switcher) | UI language selection, locale architecture |
 
 ## Quick Start
 
